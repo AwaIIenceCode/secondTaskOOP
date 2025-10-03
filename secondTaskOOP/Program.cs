@@ -17,7 +17,7 @@ class Player
     }
     public Player(string name, int level, int health) : this(name, level)
     {
-        this._health = (health >= 1 && health <= 100) ? level : 100;
+        this._health = (health >= 1 && health <= 100) ? health : 100;
     }
     public void Print()
     {
